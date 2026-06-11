@@ -22,6 +22,6 @@ public class Usuario {
     
     @OneToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "aluno_id")
-    private Usuario usuario;
+    private Aluno aluno;
 
 }
